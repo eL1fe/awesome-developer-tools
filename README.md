@@ -126,6 +126,7 @@ Keep your apps running smoothly.
 | [Datadog](https://datadoghq.com) | Cloud monitoring | Paid |
 | [Better Stack](https://betterstack.com) | Uptime monitoring and incident management | Freemium |
 | [Checkly](https://checklyhq.com) | API and browser monitoring | Freemium |
+| [NeoMundi](https://github.com/neomundi-io/n8n-nodes-neomundi) | Inspect and compare recorded agent steps across n8n missions to locate changes in reported token usage. | Freemium |
 
 ---
 
